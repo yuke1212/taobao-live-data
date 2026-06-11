@@ -25,17 +25,18 @@ git push origin main
 
 if %errorlevel% neq 0 (
     echo.
-    echo 推送失败！请确认：
-    echo   1. 已创建 GitHub 仓库
-    echo   2. 已设置远程地址: git remote add origin https://github.com/你的用户名/仓库名.git
-    echo   3. 网络连接正常
+    echo 推送失败！请检查网络连接。
     echo.
     pause
     exit /b 1
 )
 
 echo.
-echo 部署完成！分享地址见 GitHub Pages URL
-echo （通常为 https://用户名.github.io/仓库名/share.html）
+echo ========================================
+echo  部署完成！
+echo.
+echo  分享地址:
+echo  https://yuke1212.github.io/taobao-live-data/share.html
+echo ========================================
 echo.
 pause
